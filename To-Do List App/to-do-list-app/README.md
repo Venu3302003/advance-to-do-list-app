@@ -96,7 +96,7 @@ Mobile app version
 
 VENU
 Aspiring Web Developer | Internship Project
-GitHub:
+GitHub: https://github.com/Venu3302003/advance-to-do-list-app/
 
 ⭐ Conclusion
 
@@ -105,4 +105,5 @@ This project demonstrates strong front-end development skills including:
 ✔ Event Handling
 ✔ UI/UX Design
 ✔ Data Storage with LocalStorage
+
 ✔ Advanced JavaScript Features
